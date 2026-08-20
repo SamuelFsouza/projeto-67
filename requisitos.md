@@ -1,0 +1,32 @@
+- LISTA DE REQUISITOS DO SITE DO CAMPEONATO DE INTERNACIONAL DE FARMAR AURA
+
+- Botão de clique para aumentar o índice da farmação de aura
+- Cadastro de competidores do campeonato
+- Ranking de classificação 
+- Cadastro de jurados
+- seletiva de farmadores de aura
+- Menu para mostrar informações
+- Histórico dos campeões
+- Loja de acessórios necessários para farmar aura
+- Ter uma loja que necessita de AuraCoins para comprar itens necessários
+- Pacotes de itens que dão muita aura
+- Gamepass 2X aura
+- VIP: 2X aura e acessórios
+- Missões para farmar aura
+- Anuncio para reivindicar aura
+- Pacotes de AuraCoin
+- Batalhas em grupo e individual de aura
+- Chat de grupo e chat geral
+- Torneio
+- Campeonato
+- Parede da aura
+- Emotes 
+- Titulos para os jogadores
+- Arena de aura
+- Aura Personalizada 
+- Login diária
+- Streak de vitórias
+- Filtro de chat
+- Roleta de prêmios
+- Clã
+- Batalha entre Clã
